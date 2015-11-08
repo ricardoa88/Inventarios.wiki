@@ -1,4 +1,4 @@
-1. Acepte invitación para unirse a la cuenta CATD en github.
+1. Acepte invitación para unirse a la cuenta ricardoa88 en github.
 
 2. Inicie sesión en Github con su nombre de usuario y contraseña.
 
@@ -16,7 +16,7 @@
  
 4. Para inicializar el repositorio:
    
-   a. Cree la carpeta Saludsis del proyecto en una partición del disco duro del PC diferente a la del sistema operativo.
+   a. Cree la carpeta Inventarios del proyecto en una partición del disco duro del PC diferente a la del sistema operativo.
    
    b. Ejecute Git extensión y cree un nuevo repositorio.
  
@@ -30,7 +30,7 @@
 
    b. En la consola escriba el siguiente comando para cambiarse a la nueva rama:
       
-      _$ git checkout –b develop-t2_
+      _$ git checkout –b Desarrollo_
 
 6. Para configurar el repositorio Origin:
    
@@ -46,11 +46,11 @@
 
    d. Seguido del comando pegue la URL de la copia del proyecto y oprima la tecla ENTER. Debe quedar de la siguiente manera: 
 
-   _$ git remote add origin https://github.com/Nombredelrepositorio/SaludSis.git_
+   _$ git remote add origin https://github.com/Nombredelrepositorio/Inventarios.git_
 
 7. Para configurar el repositorio Master:
 
-   a. Diríjase al proyecto principal catd/saludsis almacenado en Github.
+   a. Diríjase al proyecto principal ricardoa88/Inventarios almacenado en Github.
 
    b. Haga clic en el botón para copiar la URL del repositorio
 
@@ -72,7 +72,7 @@
 
    f. En la consola escriba el siguiente comando:
 
-      _$ git pull upstream develop-t2_
+      _$ git pull upstream Desarrollo_
 
    g. Ingrese sus credenciales de usuario (User name y password) y haga clic en el botón OK
 
@@ -82,6 +82,6 @@
 
    ![Paso7g](http://i.imgur.com/xc9luFm.jpg)
 
-   h. En la consola escriba el siguiente comando para crear una nueva rama personal para realizar los cambios (push) y no modificar la rama develop-t2.
+   h. En la consola escriba el siguiente comando para crear una nueva rama personal para realizar los cambios (push) y no modificar la rama Desarrollo.
 
-      _$ git checkout –b nombrerama develop-t2_
+      _$ git checkout –b nombrerama Desarrollo_
